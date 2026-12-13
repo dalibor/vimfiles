@@ -91,9 +91,6 @@
 [submodule "bundle/tabular"]
 	path = bundle/tabular
 	url = git@github.com:godlygeek/tabular.git
-[submodule "bundle/vim-markdown"]
-	path = bundle/vim-markdown
-	url = git@github.com:tpope/vim-markdown.git
 [submodule "bundle/file-line"]
 	path = bundle/file-line
 	url = git@github.com:bogado/file-line
@@ -112,3 +109,6 @@
 [submodule "bundle/typescript-vim"]
 	path = bundle/typescript-vim
 	url = git@github.com:leafgarland/typescript-vim.git
+[submodule "bundle/vim-markdown"]
+	path = bundle/vim-markdown
+	url = git@github.com:preservim/vim-markdown.git

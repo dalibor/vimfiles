@@ -14,7 +14,7 @@ Personalized vim configuration.
 * https://github.com/tpope/vim-endwise
 * https://github.com/tpope/vim-commentary
 * https://github.com/tpope/vim-cucumber
-* https://github.com/tpope/vim-markdown
+* https://github.com/preservim/vim-markdown
 * https://github.com/scrooloose/nerdtree
 * https://github.com/corntrace/bufexplorer
 * https://github.com/ervandew/supertab
@@ -78,4 +78,12 @@ git submodule update --init --recursive --force
 
 # Generate documentations for bundled plugins
 :Helptags
+```
+
+### Removing a plugin
+
+```
+git submodule deinit -f bundle/<plugin>
+git rm -f bundle/<plugin>
+rm -rf .git/modules/bundle/<plugin>
 ```
