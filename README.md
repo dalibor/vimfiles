@@ -43,6 +43,7 @@ Personalized vim configuration.
 Own plugins live in `local/` (loaded by pathogen next to `bundle/`):
 
 * [doclink](local/doclink): `ge` follows `path/to/file.md#anchor` links in any filetype
+* [taglink](local/taglink): `gd` in markdown follows `t:scope.file.function` flow tags to the code
 
 ## Installation
 

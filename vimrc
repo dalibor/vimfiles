@@ -665,7 +665,10 @@ nnoremap <Leader>h :call ViewHtmlText(@+)<CR>
 
 " doclink (local/doclink): `ge` follows path/to/file.md#anchor in any filetype.
 " vim-markdown maps `ge` buffer-locally; this runs after its ftplugin and wins.
+" taglink (local/taglink): `gd` follows t:scope.file.function tags to the code,
+" in markdown files only (`gd` already does other work in .go files).
 augroup doclink_markdown
   autocmd!
   autocmd FileType markdown nnoremap <buffer> <silent> ge :call doclink#Follow()<CR>
+  autocmd FileType markdown nnoremap <buffer> <silent> gd :call taglink#Follow()<CR>
 augroup END
