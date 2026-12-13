@@ -6,7 +6,8 @@
 runtime bundle/vim-pathogen/autoload/pathogen.vim
 
 " Load pathogen bundled plugins
-execute pathogen#infect()
+" bundle/ holds third-party submodules, local/ holds my own plugins
+execute pathogen#infect('bundle/{}', 'local/{}')
 
 " Turn on syntax highlighting
 syntax on
@@ -662,5 +663,9 @@ vnoremap <Leader>h y:call ViewHtmlText(@@)<CR>
 " On Linux, use @* for current selection or @+ for text in clipboard.
 nnoremap <Leader>h :call ViewHtmlText(@+)<CR>
 
-" Disable markdown recommended style
-let g:markdown_recommended_style = 0
+" doclink (local/doclink): `ge` follows path/to/file.md#anchor in any filetype.
+" vim-markdown maps `ge` buffer-locally; this runs after its ftplugin and wins.
+augroup doclink_markdown
+  autocmd!
+  autocmd FileType markdown nnoremap <buffer> <silent> ge :call doclink#Follow()<CR>
+augroup END

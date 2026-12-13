@@ -38,6 +38,12 @@ Personalized vim configuration.
 * https://github.com/editorconfig/editorconfig-vim
 - https://github.com/leafgarland/typescript-vim
 
+### Local plugins
+
+Own plugins live in `local/` (loaded by pathogen next to `bundle/`):
+
+* [doclink](local/doclink): `ge` follows `path/to/file.md#anchor` links in any filetype
+
 ## Installation
 
 ```sh
