@@ -231,7 +231,7 @@ nmap <leader>bd :bprevious<cr>:bdelete #<cr>
 nmap <leader>bD :bufdo bd<cr>
 
 " Clear the search buffer when hitting return
-:nnoremap <cr> :nohlsearch<cr>
+nnoremap <leader><cr> :nohlsearch<cr>
 
 " Copy current file path
 function! CopyFilePath()
